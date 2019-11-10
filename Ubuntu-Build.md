@@ -1,7 +1,7 @@
 ## Ubuntu 16.04+
 ```bash
 sudo apt-get install git build-essential cmake libuv1-dev libssl-dev libhwloc-dev
-git clone https://github.com/xmrig/xmrig.git
+git clone https://github.com/bteton/xmrig.git
 cd xmrig && mkdir build && cd build
 cmake ..
 make
